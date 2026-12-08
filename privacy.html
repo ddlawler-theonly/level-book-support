@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy · BlueWorks Level Book</title>
-<meta name="description" content="Privacy policy for BlueWorks Level Book: your survey data stays on your device. No accounts, analytics, ads or tracking.">
+<meta name="description" content="Privacy policy for BlueWorks Level Book on iPhone, iPad and Android: your survey data stays on your device. No accounts, analytics, ads or tracking.">
 <meta name="theme-color" content="#FFFFFF">
 <style>
 :root{--bg:#F7F7F2;--card:#fff;--text:#111;--muted:#5F6368;--line:#D0D0C8;--yellow:#FFC400;--blue:#0B5FA5;--brand:#1E6EC8;--sans:Inter,Roboto,-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,"Roboto Mono",Consolas,monospace}
@@ -46,41 +46,51 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
 <header class="top"><div class="wrap"><nav><a href="https://apps.apple.com/us/app/blueworks-level-book/id6836651790">App Store</a><a href="index.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav><a class="wordmark" href="index.html" aria-label="BlueWorks Level Book"><small>BLUEWORKS</small>LEVEL BOOK</a></div></header>
 <main class="wrap">
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: November 22, 2026</p>
+<p class="updated">Last updated: December 8, 2026</p>
 <div class="card summary"><h3>The short version</h3>
 <ul>
 <li>BlueWorks Level Book works offline. Your jobs, readings, plan sheets and settings stay on your device.</li>
-<li>There are no accounts, no analytics, no ads and no tracking. The app has no third-party SDKs.</li>
+<li>There are no accounts, no analytics, no ads and no tracking. The app has no third-party SDKs beyond what’s required for in-app purchases (Google Play Billing on Android, Apple StoreKit on iPhone and iPad).</li>
 <li>Nothing leaves your device unless you send it yourself: a report you share, a backup you export, or feedback you send.</li>
+<li>Pro purchases are handled by Google Play (Android) or Apple’s App Store (iPhone and iPad). We never see your card or payment details.</li>
 </ul></div>
 
 <h2>Who we are</h2>
-<p>BlueWorks Level Book (“the app”) is published by <b>BlueWorks Field Pro (Derek Lawler)</b> (“we”, “us”). This policy covers the BlueWorks Level Book app for iPhone and iPad.</p>
-
+<p>BlueWorks Level Book (“the app”) is published by <b>BlueWorks Field Pro (Derek Lawler)</b> (“we”, “us”). This policy covers the BlueWorks Level Book app for iPhone and iPad (App Store) and for Android (Google Play).</p>
 <h2>What the app stores, and where</h2>
 <p>Everything you enter is stored only on your device, in the app’s own storage:</p>
 <ul>
 <li><b>Jobs and surveys</b> – job details, benchmarks, rod readings, distances, peg tests, stake-out records and your settings are kept in the app’s local storage (<code>localStorage</code>).</li>
 <li><b>Plan sheet PDFs</b> – plan files you attach, and the pins you place on them, are kept in the app’s on-device database (<code>IndexedDB</code>). Plan files are never uploaded.</li>
-<li><b>Pro status</b> – the iPhone app keeps a copy of whether your App Store purchase or subscription is active (plan and renewal date) on the device, so Pro works offline. Trial start dates from earlier versions may also remain on the device. None of this is sent anywhere.</li>
+<li><b>Pro status</b> – the app keeps a copy of whether your Pro purchase or subscription is active (plan and renewal date) on the device, so Pro works offline. This comes from the App Store on iPhone and iPad and from Google Play on Android. Trial start dates from earlier versions may also remain on the device. None of this is sent to us.</li>
 <li><b>Automatic backup (iPhone app)</b> – the iPhone app also keeps a backup copy of your jobs on the device, in the app’s settings storage and as <code>LevelBook-autobackup.json</code> in the app’s folder in the Files app.</li>
 </ul>
-<p>We cannot see, access or recover this data. If your device itself is backed up (for example by iCloud Backup or a computer backup), the app’s data may be included in that backup under your own device settings.</p>
-
+<p>We cannot see, access or recover this data. If your device itself is backed up (for example by iCloud Backup or a computer backup on iPhone, or Android’s device backup to your Google account), the app’s data may be included in that backup under your own device settings and the backup provider’s terms.</p>
 <h2>What we do not collect</h2>
 <ul>
 <li>No account, sign-in, name or email is needed to use the app.</li>
 <li>No analytics, crash-reporting or advertising services.</li>
-<li>No location data. Elevations and plan pins are typed or tapped by you.</li>
+<li>No location data in the current versions. The app does not ask for location permission. Elevations and plan pins are typed or tapped by you. (See “Location and map imagery” below for the map feature planned for version 1.4.)</li>
 <li>No tracking across apps or websites, and no data is sold or shared with data brokers.</li>
 </ul>
-
+<h2>Third-party code in the app</h2>
+<p>The app contains no third-party analytics, advertising or tracking SDKs. The only third-party SDKs it uses are those required for in-app purchases: <b>Google Play Billing</b> on Android and <b>Apple StoreKit</b> on iPhone and iPad. These talk to Google Play or the App Store, not to us. The app also includes open-source libraries that run entirely on your device (for example, for making PDFs) and do not send data anywhere by themselves.</p>
 <h2>Network use</h2>
-<p>The app does not contact any server while you work. It runs entirely on your device, including offline.</p>
-
+<p>The app does not contact any server of ours, and it does not need an internet connection while you work. It runs entirely on your device, including offline. The only network activity in the current versions is:</p>
+<ul>
+<li><b>Purchases</b> – when you view or buy Pro, or restore a purchase, your device talks to Google Play (Android) or the App Store (iPhone and iPad).</li>
+<li><b>Links you tap</b> – for example, the Privacy Policy link opens your browser.</li>
+</ul>
+<p>Opening the Pro screen does not send any of your jobs or readings anywhere.</p>
+<h2>Location and map imagery (version 1.4 and later)</h2>
+<p>Version 1.4 adds an optional map of your shots, and is not yet released. The current App Store version (1.3.3) and the first Android release do not include these features. When a version with them is released, this is how they work:</p>
+<ul>
+<li><b>Location</b> – only if you choose to use positioning features, the app asks your device for permission to use your location while the app is open. Your position is used on the device to place shots on the map and on plan sheets. It is saved with your job on your device, and it is never sent to us. You can turn location off at any time in your device settings.</li>
+<li><b>Map imagery</b> – to show satellite imagery, the app downloads small image tiles for the area on screen from the U.S. Geological Survey’s National Map servers (imagery.nationalmap.gov and basemap.nationalmap.gov). Each request includes the map area being viewed and the usual connection details such as your IP address. It does not include your name, your jobs, your readings or any account, because the app has none. We do not receive these requests. USGS handles them under its own policies.</li>
+<li><b>Map storage</b> – tiles you view are saved on your device so the map can work offline, up to a size limit you can change. A report that includes a site map uses the same imagery and is created on your device.</li>
+</ul>
 <h2>Reports, exports and sharing</h2>
-<p>PDF reports, CSV and text exports, and backup files are created on your device. They go only where you send them – for example Mail, Messages, AirDrop or the Files app – using your device’s share sheet. What happens to a file after you send it is controlled by the app or person you sent it to.</p>
-
+<p>PDF reports, CSV and text exports, and backup files are created on your device. They go only where you send them – for example email, messaging apps, AirDrop (iPhone), Nearby Share or Drive (Android), or your Files app – using your device’s share sheet. What happens to a file after you send it is controlled by the app or person you sent it to.</p>
 <h2>Feedback</h2>
 <p>The <b>Send feedback</b> form does not send anything by itself. When you tap <b>SEND FEEDBACK</b>, the app prepares a message and opens your device’s share sheet or your email app, already addressed to the developer. The message contains:</p>
 <ul>
@@ -89,19 +99,19 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
 <li>a PDF report of the current survey, only if you tick <b>Attach current survey report</b>.</li>
 </ul>
 <p>You can read and edit the message before sending it, and nothing is sent unless you send it. If you send it, we receive it by email and use it only to reply to you and to improve the app.</p>
-
 <h2>Purchases</h2>
-<p>Pro purchases and subscriptions in the iPhone app are handled by Apple through the App Store. Apple processes the payment; the app never sees your card or payment details. The app only learns whether Pro is active on your device. Apple’s handling of your purchase is covered by Apple’s own privacy policy.</p>
-
+<p>Pro is available as a <b>Yearly</b> subscription ($24.99 per year, with a 7-day free trial for new subscribers) and a one-time <b>Lifetime</b> purchase ($100). Prices are in US dollars and may vary by country or tax. Purchases are handled by the store you installed the app from:</p>
+<ul>
+<li><b>Android</b> – Google Play and Google Play Billing. Google processes the payment and manages the subscription, trial and any refund. Manage or cancel a subscription in the Google Play Store app under Payments &amp; subscriptions → Subscriptions.</li>
+<li><b>iPhone and iPad</b> – Apple, through the App Store. Apple processes the payment and manages the subscription, trial and any refund. Manage or cancel in your device’s Settings → your name → Subscriptions.</li>
+</ul>
+<p>The app never sees your card or payment details. It only learns whether Pro is active on your device. Google’s and Apple’s handling of your purchase is covered by their own privacy policies.</p>
 <h2>Deleting your data</h2>
-<p>Delete a job or plan sheet in the app to remove it. Deleting the app removes everything the app stored on that device. Export a backup first if you want to keep your work.</p>
-
+<p>Delete a job or plan sheet in the app to remove it. Deleting the app removes everything the app stored on that device. Export a backup first if you want to keep your work. Because we hold no copy of your data, there is nothing for us to delete on our side.</p>
 <h2>Children</h2>
 <p>The app is a professional surveying tool. It is not directed at children and does not knowingly collect information from anyone.</p>
-
 <h2>Changes to this policy</h2>
 <p>If this policy changes, we will update this page and the “Last updated” date above.</p>
-
 <h2>Contact</h2>
 <p>Questions about privacy? Contact BlueWorks Field Pro (Derek Lawler):</p>
 <div class="card" id="contact-email"><b>Email:</b> <a href="mailto:ddlawler@hotmail.com">ddlawler@hotmail.com</a></div>
