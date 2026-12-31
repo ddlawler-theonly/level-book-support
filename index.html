@@ -52,6 +52,39 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
 .soon{display:inline-block;border:2px solid var(--line);border-radius:999px;padding:7px 16px;font-weight:700;color:var(--muted)}
 .links a{margin-right:16px;font-weight:700;text-decoration:none}
 @media (max-width:480px){.hero h1{font-size:28px}nav{float:none;display:block;margin:10px 0 0}nav a{margin:0 14px 0 0}}
+/* crew & company packs */
+.crew-head{font-size:24px;line-height:1.25;margin:0 0 8px}
+.crew-sub{color:var(--muted);margin:0 0 6px}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 12px}
+.pack{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 14px 14px;box-shadow:0 1px 3px rgba(0,0,0,.08);text-align:center}
+.pack.popular{border:2px solid var(--yellow);box-shadow:0 2px 8px rgba(255,196,0,.28)}
+.pack h3{font-size:16px;line-height:1.3;margin:0 0 8px}
+.pack .amt{font-size:26px;font-weight:800;line-height:1.1;margin:0 0 2px}
+.pack .per{color:var(--muted);font-size:14px;margin:0 0 14px}
+.pack .btn{margin-top:auto;align-self:center;border:0;font:inherit;font-size:15px;cursor:pointer}
+.badge{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--yellow);color:#111;border-radius:999px;padding:2px 12px;font-size:12px;font-weight:800;letter-spacing:.03em;white-space:nowrap}
+.footnote{font-size:15px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;margin:4px 0 0}
+h3.sub{font-size:18px;margin:20px 0 10px}
+ol.steps{list-style:none;counter-reset:step;padding:0;margin:0 0 6px}
+ol.steps li{counter-increment:step;position:relative;padding:2px 0 2px 42px;margin:0 0 10px;min-height:30px}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--yellow);color:#111;font-weight:800;text-align:center;line-height:30px}
+.invoice label{display:block;font-weight:700;font-size:15px;margin:12px 0 4px}
+.invoice label .opt{font-weight:400;color:var(--muted)}
+.invoice input[type=text],.invoice input[type=email],.invoice select,.invoice textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit;font-size:16px}
+.invoice textarea{min-height:84px;resize:vertical}
+.invoice .check{display:flex;gap:10px;align-items:flex-start;font-weight:700;margin:14px 0 2px}
+.invoice .check input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--brand);flex:none}
+.invoice .check small{display:block;font-weight:400;color:var(--muted)}
+.invoice button.btn{border:0;font:inherit;cursor:pointer;margin-top:14px}
+.fallback{display:none;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}
+.fallback.show{display:block}
+.fallback p{margin:0 0 8px}
+.fallback pre{white-space:pre-wrap;word-break:break-word;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;color:var(--text);font-family:var(--mono);font-size:13px;margin:0 0 8px}
+.fallback .mini{background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:inherit;font-size:14px;font-weight:700;color:var(--blue);cursor:pointer}
+html{scroll-behavior:smooth}
+#invoice{scroll-margin-top:16px}
+@media (max-width:720px){.packs{grid-template-columns:1fr;gap:18px}.pack{padding-top:16px}}
+@media (max-width:480px){.crew-head{font-size:21px}}
 </style>
 </head>
 <body>
@@ -67,14 +100,143 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
 <div class="card product">
 <h3>BlueWorks Level Book</h3>
 <p>BlueWorks Level Book is a digital level book for civil surveyors. It handles site levels, level loops and level runs, with the math and closure checks done for you, and shows each rod reading on a visual level rod as you enter it.</p>
-<div class="btns"><a class="btn" href="https://apps.apple.com/us/app/blueworks-level-book/id6836651790">Download on the App Store</a><span class="soon">Coming soon to Google Play</span></div>
-<p>Available now for iPhone and iPad.</p>
+<div class="btns"><a class="btn" href="https://apps.apple.com/us/app/blueworks-level-book/id6836651790">Download on the App Store</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.blueworksfieldpro.levelbook">Get it on Google Play</a></div>
+<p>Available now for iPhone, iPad, and Android.</p>
 <p class="links"><a href="support.html">Level Book Support &amp; Manual</a><a href="privacy.html">Privacy Policy</a></p>
 </div>
 
+<h2 id="crew">Crew &amp; Company Packs</h2>
+<div class="card">
+<p class="crew-head"><b>Equip Your Whole Survey Crew — Save Up to 30%</b></p>
+<p class="crew-sub">One Blue Works Services LLC invoice, zero app-store renewal headaches. Unlock BlueWorks Level Book Pro across your crew's phones with a single Crew Code (works on both iOS and Android).</p>
+<div class="packs">
+<div class="pack">
+<h3>5-Seat Crew Pro (Annual)</h3>
+<p class="amt">$99/yr</p>
+<p class="per">per year</p>
+<button type="button" class="btn" data-pack="crew5-annual">Select Pack</button>
+</div>
+<div class="pack popular">
+<span class="badge">Most Popular</span>
+<h3>5-Seat Crew Pro (Lifetime)</h3>
+<p class="amt">$399</p>
+<p class="per">one-time</p>
+<button type="button" class="btn" data-pack="crew5-lifetime">Select Pack</button>
+</div>
+<div class="pack">
+<h3>10-Seat Company Pro (Lifetime)</h3>
+<p class="amt">$699</p>
+<p class="per">one-time</p>
+<button type="button" class="btn" data-pack="company10-lifetime">Select Pack</button>
+</div>
+</div>
+<p class="footnote">Need Pro Max (GPS mapping, contours &amp; pipe tools)? 5 seats — $249/yr or $799 Lifetime · 10 seats — $1,399 Lifetime — just note Pro Max on your request.</p>
+
+<h3 class="sub">How It Works</h3>
+<ol class="steps">
+<li>Choose your pack and pay your Blue Works Services LLC invoice.</li>
+<li>Receive your company's Crew Code by email.</li>
+<li>Each crew member opens BlueWorks Level Book and enters the Crew Code to unlock Pro.</li>
+</ol>
+
+<h3 class="sub" id="invoice">Request an Invoice</h3>
+<form class="invoice" id="invoice-form" novalidate>
+<label for="inv-name">Name</label>
+<input type="text" id="inv-name" name="name" autocomplete="name" required>
+<label for="inv-company">Company</label>
+<input type="text" id="inv-company" name="company" autocomplete="organization" required>
+<label for="inv-email">Email</label>
+<input type="email" id="inv-email" name="email" autocomplete="email" required>
+<label for="inv-pack">Pack Selection</label>
+<select id="inv-pack" name="pack" required>
+<option value="crew5-annual">5-Seat Crew Pro — $99/yr</option>
+<option value="crew5-lifetime" selected>5-Seat Crew Pro Lifetime — $399</option>
+<option value="company10-lifetime">10-Seat Company Pro Lifetime — $699</option>
+</select>
+<label class="check" for="inv-promax"><input type="checkbox" id="inv-promax" name="promax"><span>Upgrade to Pro Max Crew Pack <small id="promax-hint">Pro Max: 5 seats — $799 Lifetime</small></span></label>
+<label for="inv-notes">Notes <span class="opt">(optional)</span></label>
+<textarea id="inv-notes" name="notes"></textarea>
+<button type="submit" class="btn">Request Invoice</button>
+<div class="fallback" id="inv-fallback" aria-live="polite">
+<p>Your email app should have opened with this request. If it didn't, email <a href="mailto:dlawler@blueworksfieldspro.com" id="inv-mailto-link">dlawler@blueworksfieldspro.com</a> and paste the summary below, or <a href="#" id="inv-retry">try opening your email app again</a>.</p>
+<pre id="inv-summary"></pre>
+<button type="button" class="mini" id="inv-copy">Copy summary</button> <span id="inv-copied"></span>
+</div>
+</form>
+</div>
+
 <h2>Contact</h2>
-<div class="card" id="contact-email"><b>Email:</b> <a href="mailto:ddlawler@hotmail.com">ddlawler@hotmail.com</a></div>
+<div class="card" id="contact-email"><b>Email:</b> <a href="mailto:dlawler@blueworksfieldspro.com">dlawler@blueworksfieldspro.com</a></div>
 </main>
 <footer><div class="wrap">&copy; 2026 Blue Works Services LLC. All rights reserved. · <a href="privacy.html">Privacy Policy</a> · <a href="support.html">Support</a></div></footer>
+<script>
+(function(){
+  var TO = "dlawler@blueworksfieldspro.com";
+  var PACKS = {
+    "crew5-annual":       {label:"5-Seat Crew Pro (Annual)",   price:"$99/yr",    max:"5-Seat Crew Pro Max (Annual)",   maxPrice:"$249/yr"},
+    "crew5-lifetime":     {label:"5-Seat Crew Pro (Lifetime)", price:"$399 one-time", max:"5-Seat Crew Pro Max (Lifetime)", maxPrice:"$799 Lifetime"},
+    "company10-lifetime": {label:"10-Seat Company Pro (Lifetime)", price:"$699 one-time", max:"10-Seat Crew Pro Max (Lifetime)", maxPrice:"$1,399 Lifetime"}
+  };
+  var form = document.getElementById("invoice-form");
+  var pack = document.getElementById("inv-pack");
+  var promax = document.getElementById("inv-promax");
+  var hint = document.getElementById("promax-hint");
+  var lastHref = "";
+  function updateHint(){
+    var p = PACKS[pack.value];
+    hint.textContent = "Pro Max: " + p.max.replace(" Crew", "").replace(" (Annual)","").replace(" (Lifetime)","") + " — " + p.maxPrice;
+  }
+  pack.addEventListener("change", updateHint);
+  updateHint();
+  Array.prototype.forEach.call(document.querySelectorAll(".pack .btn[data-pack]"), function(b){
+    b.addEventListener("click", function(){
+      pack.value = b.getAttribute("data-pack");
+      updateHint();
+      var target = document.getElementById("invoice");
+      target.scrollIntoView({behavior:"smooth", block:"start"});
+      setTimeout(function(){ document.getElementById("inv-name").focus({preventScroll:true}); }, 600);
+    });
+  });
+  function val(id){ return document.getElementById(id).value.trim(); }
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var missing = ["inv-name","inv-company","inv-email"].map(function(id){ return document.getElementById(id); }).filter(function(el){ return !el.value.trim(); });
+    var email = document.getElementById("inv-email");
+    if (missing.length){ missing[0].focus(); missing[0].reportValidity && missing[0].reportValidity(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())){ email.focus(); email.setCustomValidity("Please enter a valid email address."); email.reportValidity(); email.setCustomValidity(""); return; }
+    var p = PACKS[pack.value];
+    var chosen = promax.checked ? p.max + " — " + p.maxPrice : p.label + " — " + p.price;
+    var subject = "Crew Pack Invoice Request: " + chosen + (val("inv-company") ? " — " + val("inv-company") : "");
+    var lines = [
+      "Hello Blue Works Services LLC,",
+      "",
+      "I would like to request an invoice for the following crew pack:",
+      "",
+      "Pack: " + chosen,
+      "Pro Max upgrade: " + (promax.checked ? "Yes" : "No"),
+      "Name: " + val("inv-name"),
+      "Company: " + val("inv-company"),
+      "Email: " + val("inv-email"),
+      "Notes: " + (val("inv-notes") || "—"),
+      "",
+      "Thank you."
+    ];
+    var body = lines.join("\n");
+    lastHref = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    document.getElementById("inv-summary").textContent = "To: " + TO + "\nSubject: " + subject + "\n\n" + body;
+    document.getElementById("inv-mailto-link").href = lastHref;
+    document.getElementById("inv-fallback").classList.add("show");
+    document.getElementById("inv-copied").textContent = "";
+    window.location.href = lastHref;
+  });
+  document.getElementById("inv-retry").addEventListener("click", function(e){ e.preventDefault(); if (lastHref) window.location.href = lastHref; });
+  document.getElementById("inv-copy").addEventListener("click", function(){
+    var text = document.getElementById("inv-summary").textContent;
+    var done = function(){ document.getElementById("inv-copied").textContent = "Copied"; };
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, function(){}); }
+    else { var r = document.createRange(); r.selectNodeContents(document.getElementById("inv-summary")); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); try { document.execCommand("copy"); done(); } catch (err) {} }
+  });
+})();
+</script>
 </body>
 </html>
